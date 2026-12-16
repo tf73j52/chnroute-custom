@@ -1956,7 +1956,6 @@
     "hyperbeam.com";
     "hyperrate.com";
     "hypothes.is";
-    "hysteria.network";
     "i-scmp.com";
     "i.111666.best";
     "i.lithium.com";
@@ -3922,6 +3921,7 @@
     "uymaarip.com";
     "v.recipes";
     "v2.help";
+    "v2.hysteria.network";
     "v2ex.com";
     "v2fly.org";
     "v2ray.com";

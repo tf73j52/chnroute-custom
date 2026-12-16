@@ -1,7 +1,7 @@
-build_time: 2026-12-16 07:35:04 UTC
+build_time: 2026-12-16 22:50:15 UTC
 upstream: https://raw.githubusercontent.com/ruijzhan/chnroute/master
-upstream_sig: a4f90fc135b78f1e
+upstream_sig: d3c18e24ba893d0f
 cn_entries: 7829（上游 7977 + 自定义 15）
-gfw_domains: 4415（上游+自定义 5，排除 0，剔除子域 20）
+gfw_domains: 4415（上游+自定义 5，排除 0，剔除子域 19）
 cn.rsc: 178654 bytes, sha1=77b58bf758642c3b6263079297cf7ea6d7691cdb
-gfwlist.rsc: 90586 bytes, sha1=e60dddfae9b9e67c9cb977195af4288edb618fca
+gfwlist.rsc: 90589 bytes, sha1=177ab93d0c5f2035b52ec388d5ee50b1055344d3
